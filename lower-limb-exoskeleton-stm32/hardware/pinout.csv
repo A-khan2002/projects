@@ -1,0 +1,51 @@
+Part,Part pin,Connect to,Name in code
+EMG sensor: quadriceps,OUT,A0 PA0,PIN_EMG_QUAD
+EMG sensor: quadriceps,VCC,3V3,
+EMG sensor: quadriceps,GND,GND,
+EMG sensor: hamstring,OUT,A1 PA1,PIN_EMG_HAM
+EMG sensor: hamstring,VCC,3V3,
+EMG sensor: hamstring,GND,GND,
+Emergency stop,NC 1,A2 PA4,PIN_ESTOP
+Emergency stop,NC 2,GND,
+Right knee,RPWM,A3 PB0,PIN_RKNEE_R
+Right knee,LPWM,CN10-24 PB1,PIN_RKNEE_L
+Right knee,R_EN + L_EN,EN bus,
+Right knee,VCC,3V3,
+Right knee,GND,GND,
+Right knee,B+ / B−,12V fused,
+Right knee,M+ / M−,worm gear motor,
+Right hip: LPWM wire,LPWM,CN10-14 PA11,PIN_RHIP_L
+IMU thigh LSM9DS1,SCL,D15 PB8,
+IMU thigh LSM9DS1,SDA,D14 PB9,
+IMU thigh LSM9DS1,VCC,3V3,
+IMU thigh LSM9DS1,GND,GND,
+IMU thigh LSM9DS1,SDO_AG,3V3,
+IMU shank LSM9DS1,SCL,D15 PB8,
+IMU shank LSM9DS1,SDA,D14 PB9,
+IMU shank LSM9DS1,VCC,3V3,
+IMU shank LSM9DS1,GND,GND,
+IMU shank LSM9DS1,SDO_AG,GND,
+Left knee,RPWM,D12 PA6,PIN_LKNEE_R
+Left knee,LPWM,D11 PA7,PIN_LKNEE_L
+Left knee,R_EN + L_EN,EN bus,
+Left knee,VCC,3V3,
+Left knee,GND,GND,
+Left knee,B+ / B−,12V fused,
+Left knee,M+ / M−,worm gear motor,
+Left hip,RPWM,D7 PA8,PIN_LHIP_R
+Left hip,LPWM,D8 PA9,PIN_LHIP_L
+Left hip,R_EN + L_EN,EN bus,
+Left hip,VCC,3V3,
+Left hip,GND,GND,
+Left hip,B+ / B−,12V fused,
+Left hip,M+ / M−,worm gear motor,
+EN bus,"all R_EN, L_EN",D4 PB5,PIN_ENABLE
+EN bus,10k to,GND,
+Right hip,RPWM,D2 PA10,PIN_RHIP_R
+Right hip,R_EN + L_EN,EN bus,
+Right hip,VCC,3V3,
+Right hip,GND,GND,
+Right hip,B+ / B−,12V fused,
+Right hip,M+ / M−,worm gear motor,
+NUCLEO-F103RB,3V3,3V3,
+NUCLEO-F103RB,GND,GND,

@@ -1,0 +1,17 @@
+Part,Part pin,Connect to,Name in code
+Light sensor (LDR),middle,A0,PIN_LDR
+Light sensor (LDR),LDR top,3V3,
+Light sensor (LDR),10k bottom,GND,
+BMP280,SCL,D1,
+BMP280,SDA,D2,
+BMP280,VCC,3V3,
+BMP280,GND,GND,
+BMP280,SDO,GND,
+DHT22,DATA,D5,PIN_DHT
+DHT22,VCC,3V3,
+DHT22,GND,GND,
+Rain sensor module,DO,D6,PIN_RAIN
+Rain sensor module,VCC,D7,PIN_RAIN_POWER
+Rain sensor module,GND,GND,
+NodeMCU ESP8266,GND,GND,
+NodeMCU ESP8266,3V3,3V3,

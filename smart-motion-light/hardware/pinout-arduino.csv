@@ -1,0 +1,27 @@
+Part,Part pin,Connect to,Name in code
+Light sensor (LDR),middle,A0,PIN_LDR
+Light sensor (LDR),LDR top,5V,
+Light sensor (LDR),10k bottom,GND,
+7-segment digit,g,D12,PIN_SEG_G
+7-segment digit,f,D11,PIN_SEG_F
+7-segment digit,e,D10,PIN_SEG_E
+7-segment digit,d,D9,PIN_SEG_D
+7-segment digit,c,D8,PIN_SEG_C
+7-segment digit,b,D7,PIN_SEG_B
+7-segment digit,a,D6,PIN_SEG_A
+7-segment digit,COM,GND,
+Buzzer,+,D5,PIN_BUZZ
+Buzzer,−,GND,
+Lamp relay,IN,D4,PIN_RELAY
+Lamp relay,VCC,5V,
+Lamp relay,GND,GND,
+Lamp relay,COM,lamp supply +,
+Lamp relay,NO,lamp +,
+PIR HC-SR501,OUT,D3,PIN_PIR
+PIR HC-SR501,VCC,5V,
+PIR HC-SR501,GND,GND,
+IR obstacle sensor,OUT,D2,PIN_IR
+IR obstacle sensor,VCC,5V,
+IR obstacle sensor,GND,GND,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,

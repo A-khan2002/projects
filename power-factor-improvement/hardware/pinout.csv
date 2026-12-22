@@ -1,0 +1,30 @@
+Part,Part pin,Connect to,Name in code
+ACS712-5A,OUT,A0,PIN_AMP
+ACS712-5A,VCC,5V,
+ACS712-5A,GND,GND,
+ACS712-5A,IP+,line end,
+ACS712-5A,IP−,load,
+Capacitor 3: MOC3043,LED + (330 ohm),3V3,
+Capacitor 3: MOC3043,LED −,D0,PIN_C3
+Capacitor 3: MOC3043,"4, 6",BT136 → 220 µF AC,
+16x2 LCD with I2C,SCL,D1,
+16x2 LCD with I2C,SDA,D2,
+16x2 LCD with I2C,VCC,3V3,
+16x2 LCD with I2C,GND,GND,
+Voltage zero-cross,LM393 out 1,D5,PIN_ZC_V
+Voltage zero-cross,VCC,3V3,
+Voltage zero-cross,GND,GND,
+Voltage zero-cross,IN,"12 V AC, divided",
+Current zero-cross,LM393 out 2,D6,PIN_ZC_I
+Current zero-cross,VCC,3V3,
+Current zero-cross,GND,GND,
+Current zero-cross,IN,ACS712 OUT / 2,
+Capacitor 1: MOC3043,LED + (330 ohm),D7,PIN_C1
+Capacitor 1: MOC3043,LED −,GND,
+Capacitor 1: MOC3043,"4, 6",BT136 → 47 µF AC,
+Capacitor 2: MOC3043,LED + (330 ohm),D8,PIN_C2
+Capacitor 2: MOC3043,LED −,GND,
+Capacitor 2: MOC3043,"4, 6",BT136 → 100 µF AC,
+NodeMCU ESP8266,GND,GND,
+NodeMCU ESP8266,3V3,3V3,
+NodeMCU ESP8266,VIN,5V,

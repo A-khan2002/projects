@@ -1,0 +1,10 @@
+Part,Quantity
+IR obstacle sensor module,1
+Relay 5 V,1
+"74HC00, BC547, 1N4007, 1k resistors (logic version)",1
+Common-cathode seven-segment digit,1
+Arduino Nano (Arduino version),1
+HC-SR501 PIR sensor,1
+"LDR, 10k and seven 220 ohm resistors",1
+Buzzer,1
+12 V LED lamp and supply,1

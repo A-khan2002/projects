@@ -1,0 +1,17 @@
+Part,Part pin,Connect to,Name in code
+nRF24L01+ (same module),SCK,D13,
+nRF24L01+ PA/LNA,VCC,3V3,
+nRF24L01+ PA/LNA,GND,GND,
+nRF24L01+ PA/LNA,CE,D9,PIN_CE
+nRF24L01+ PA/LNA,CSN,D10,PIN_CSN
+nRF24L01+ PA/LNA,MOSI,D11,
+nRF24L01+ PA/LNA,MISO,D12,
+KK2.0 receiver side,IN5 AUX,D7,PIN_AUX
+KK2.0 receiver side,IN4 RUD,D6,PIN_RUDDER
+KK2.0 receiver side,IN3 THR,D5,PIN_THROTTLE
+KK2.0 receiver side,IN2 ELE,D4,PIN_ELEVATOR
+KK2.0 receiver side,IN1 AIL,D3,PIN_AILERON
+KK2.0 receiver side,+5V,5V,
+KK2.0 receiver side,GND,GND,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,

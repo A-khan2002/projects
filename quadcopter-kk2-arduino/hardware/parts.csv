@@ -1,0 +1,12 @@
+Part,Quantity
+F450 frame,1
+A2212 1000KV brushless motor,4
+ESC 30 A,4
+"Propeller 10x4.5, pairs of CW and CCW",2
+3S LiPo 2200 mAh and balance charger,1
+KK2.0 flight controller (version A),1
+MPU6050 GY-521 (version B),1
+Arduino Nano,2
+nRF24L01+ PA/LNA with AMS1117-3.3 module,2
+Two-axis joystick module,2
+"Battery strap, landing gear, LiPo alarm",1

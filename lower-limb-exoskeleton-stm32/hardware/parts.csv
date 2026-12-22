@@ -1,0 +1,10 @@
+Part,Quantity
+NUCLEO-F103RB (STM32F103RB),1
+"EMG sensor module, 3.3 V envelope output, with electrodes",2
+LSM9DS1 IMU module,2
+IBT-2 (BTS7960) motor driver,4
+12 V high-torque worm-gear DC motor,4
+12 V battery with 20 A fuse,1
+5 V power bank for the controller,1
+Emergency stop button with 2 normally-closed contacts,1
+"Aluminium frame, joint brackets, straps, mechanical end stops",1

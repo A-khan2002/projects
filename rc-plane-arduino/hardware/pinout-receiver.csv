@@ -1,0 +1,25 @@
+Part,Part pin,Connect to,Name in code
+nRF24L01+ (same module),SCK,D13,
+nRF24L01+ PA/LNA,VCC,3V3,
+nRF24L01+ PA/LNA,GND,GND,
+nRF24L01+ PA/LNA,CE,D9,PIN_CE
+nRF24L01+ PA/LNA,CSN,D10,PIN_CSN
+nRF24L01+ PA/LNA,MOSI,D11,
+nRF24L01+ PA/LNA,MISO,D12,
+Rudder servo (optional),signal,D7,PIN_RUDDER
+Rudder servo (optional),red,5V,
+Rudder servo (optional),brown,GND,
+Right elevon servo,signal,D6,PIN_RIGHT
+Right elevon servo,red,5V,
+Right elevon servo,brown,GND,
+Left elevon servo,signal,D5,PIN_LEFT
+Left elevon servo,red,5V,
+Left elevon servo,brown,GND,
+ESC 30-40 A,signal,D3,PIN_ESC
+ESC 30-40 A,red (BEC),5V,
+ESC 30-40 A,black,GND,
+ESC 30-40 A,A,motor,
+ESC 30-40 A,B,motor,
+ESC 30-40 A,C,motor,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,

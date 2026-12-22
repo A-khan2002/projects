@@ -1,0 +1,16 @@
+Part,Quantity
+Bicycle and rear-wheel stand,1
+"24 V 250 W DC motor MY1016 or similar, with 6 cm pulley",1
+Drive belt around the rear tyre or rim,1
+"Schottky diode 20 A 45 V or higher, with heat sink",1
+12 V sealed lead-acid battery 7-18 Ah,1
+Arduino Nano,1
+ACS712-20A module,1
+5 V relay module,2
+16x2 LCD with I2C backpack,1
+A3144 hall sensor and magnet,1
+30k and 7.5k 1 % resistors (or 0-25 V sensor module),1
+LM2596 converter,1
+Fuses 15 A with holders,2
+"Inverter 12 V to 230 V, 150-300 W",1
+Buzzer,1

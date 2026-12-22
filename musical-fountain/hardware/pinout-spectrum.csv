@@ -1,0 +1,25 @@
+Part,Part pin,Connect to,Name in code
+MAX4466 microphone,OUT,A0,PIN_SOUND
+MAX4466 microphone,VCC,3V3,
+MAX4466 microphone,GND,GND,
+RGB strip blue,Gate,D11,PIN_LED_B
+RGB strip blue,Source,GND,
+RGB strip blue,Drain,strip B,
+Pump 3: treble,Gate,D10,PIN_TREBLE
+Pump 3: treble,Source,GND,
+Pump 3: treble,Drain,pump 3 −,
+Pump 2: middle,Gate,D9,PIN_MID
+Pump 2: middle,Source,GND,
+Pump 2: middle,Drain,pump 2 −,
+RGB strip green,Gate,D6,PIN_LED_G
+RGB strip green,Source,GND,
+RGB strip green,Drain,strip G,
+RGB strip red,Gate,D5,PIN_LED_R
+RGB strip red,Source,GND,
+RGB strip red,Drain,strip R,
+Pump 1: bass,Gate,D3,PIN_BASS
+Pump 1: bass,Source,GND,
+Pump 1: bass,Drain,pump 1 −,
+Arduino Nano,3V3,3V3,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,

@@ -1,0 +1,19 @@
+Part,Part pin,Connect to,Name in code
+DS3231 clock module,VCC,5V,
+DS3231 clock module,GND,GND,
+DS3231 clock module,SDA,A4,
+DS3231 clock module,SCL,A5,
+"P10 panel, HUB12 connector",CLK,D13,PIN_PANEL_CLK
+"P10 panel, HUB12 connector",R,D11,PIN_PANEL_R
+"P10 panel, HUB12 connector",nOE,D9,PIN_PANEL_OE
+"P10 panel, HUB12 connector",SCLK / LAT,D8,PIN_PANEL_LAT
+"P10 panel, HUB12 connector",B,D7,PIN_PANEL_B
+"P10 panel, HUB12 connector",A,D6,PIN_PANEL_A
+"P10 panel, HUB12 connector",GND,GND,
+"P10 panel, HUB12 connector",OUT,flat cable to panel 2,
+UP button,1,D3,PIN_BUTTON_UP
+UP button,2,GND,
+SET button,1,D2,PIN_BUTTON_SET
+SET button,2,GND,
+Arduino Uno R3,5V,5V,
+Arduino Uno R3,GND,GND,

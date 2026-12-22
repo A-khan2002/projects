@@ -1,0 +1,12 @@
+Part,Quantity
+"Isolating transformer 230 V to 12 V, 2 A, enclosed and fused",1
+NodeMCU ESP8266,1
+ACS712-5A module,1
+LM393 comparator with 10k resistors and clamp diodes,1
+MOC3043 opto-triac,3
+BT136 triac,3
+"Non-polar AC capacitor 47, 100 and 220 µF",1
+"330 ohm, 100 ohm, 1 ohm 2 W, 1k resistors",3
+16x2 LCD with I2C backpack,1
+"Line model: 0.5 ohm 5 W, 2 mH choke, capacitors",1
+R and RL loads with toggle switches,3

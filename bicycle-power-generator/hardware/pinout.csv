@@ -1,0 +1,30 @@
+Part,Part pin,Connect to,Name in code
+Battery voltage divider,middle,A0,PIN_VOLT
+Battery voltage divider,bottom,GND,
+Battery voltage divider,top,battery + (fused),
+ACS712-20A,OUT,A1,PIN_AMP
+ACS712-20A,VCC,5V,
+ACS712-20A,GND,GND,
+ACS712-20A,IP+,charge relay NO,
+ACS712-20A,IP−,battery +,
+16x2 LCD with I2C,VCC,5V,
+16x2 LCD with I2C,GND,GND,
+16x2 LCD with I2C,SDA,A4,
+16x2 LCD with I2C,SCL,A5,
+Load relay,IN,D8,PIN_LOAD
+Load relay,VCC,5V,
+Load relay,GND,GND,
+Load relay,COM,battery + (fused),
+Load relay,NO,inverter +,
+Charge relay,IN,D7,PIN_RELAY
+Charge relay,VCC,5V,
+Charge relay,GND,GND,
+Charge relay,COM,diode cathode,
+Charge relay,NO,ACS712 IP+,
+Buzzer,+,D5,PIN_BUZZ
+Buzzer,−,GND,
+Hall sensor A3144,OUT,D2,PIN_HALL
+Hall sensor A3144,VCC,5V,
+Hall sensor A3144,GND,GND,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,

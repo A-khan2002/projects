@@ -1,0 +1,25 @@
+Part,Part pin,Connect to,Name in code
+nRF24L01+ (same module),SCK,D13,
+Left joystick,VCC,5V,
+Left joystick,GND,GND,
+Left joystick,VRy,A0,PIN_THROTTLE
+Left joystick,VRx,A1,PIN_YAW
+Right joystick,VCC,5V,
+Right joystick,GND,GND,
+Right joystick,VRy,A2,PIN_PITCH
+Right joystick,VRx,A3,PIN_ROLL
+nRF24L01+ PA/LNA,VCC,3V3,
+nRF24L01+ PA/LNA,GND,GND,
+nRF24L01+ PA/LNA,CE,D9,PIN_CE
+nRF24L01+ PA/LNA,CSN,D10,PIN_CSN
+nRF24L01+ PA/LNA,MOSI,D11,
+nRF24L01+ PA/LNA,MISO,D12,
+Status LED,+ (220 ohm),D4,PIN_LED
+Status LED,−,GND,
+ARM switch,1,D2,PIN_ARM
+ARM switch,2,GND,
+AUX switch,1,D3,PIN_AUX
+AUX switch,2,GND,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,
+Arduino Nano,VIN,VBAT 7.4V,

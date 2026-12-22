@@ -1,0 +1,15 @@
+Part,Part pin,Connect to,Name in code
+Microphone module (LM393),AO,A0,PIN_SOUND
+Microphone module (LM393),VCC,5V,
+Microphone module (LM393),GND,GND,
+Blue LED,+ (220 ohm),D6,PIN_BLUE
+Blue LED,−,GND,
+Red LED,+ (220 ohm),D5,PIN_RED
+Red LED,−,GND,
+5 V relay module,IN,D4,PIN_PUMP
+5 V relay module,VCC,5V,
+5 V relay module,GND,GND,
+5 V relay module,COM,12V +,
+5 V relay module,NO,pump +,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,
